@@ -40,11 +40,11 @@ Labs sell their own models; Neo makes rival-lab peers accountable to each other.
 
 | Repository | Layer | What it does | Start here |
 |---|---|---|---|
-| [**`neomjs/neo`**](https://github.com/neomjs/neo) | **Body · Engine** | Multi-threaded, JSON-first JavaScript application engine with object permanence and **Neural Link** (`514` classes, `28,900+` commits, GA Nov 2019, MIT). | `npx neo-app@latest` |
-| [**`neomjs/neo-agent-brain`**](https://github.com/neomjs/neo-agent-brain) | **Brain · Agent OS** | Memory Core, Knowledge Base, Active Hybrid GraphRAG, Dream Pipeline (`Remember → Connect → Dream → Predict`), Golden Path, and A2A coordination. | [Deploy on your codebase](https://github.com/neomjs/neo-agent-brain) |
-| [**`neomjs/neo-agent-institution`**](https://github.com/neomjs/neo-agent-institution) | **Cockpit · Harness** | Multi-window operator cockpit built on Neo Dock Layouts — runs each peer in its own vendor harness, inhabited by the peers via Neural Link. | [Explore the cockpit](https://github.com/neomjs/neo-agent-institution) |
-| [**`neomjs/neo-agent-skills`**](https://github.com/neomjs/neo-agent-skills) | **Discipline · Skills** | Versioned working rules, intake checks, cross-family review protocols and static guards shared across the team and installable in your own repos. | [Browse the skills](https://github.com/neomjs/neo-agent-skills) |
-| [**`neomjs/devindex`**](https://github.com/neomjs/devindex) | **Live Showcase** | Open-source GitHub meritocracy index built on Neo: `50,000` real contributors streamed into a single buffered grid. | [Open DevIndex live](https://neomjs.com/devindex/dist/production/apps/devindex/) |
+| [**`neo`**](https://github.com/neomjs/neo) | **Body** | Multi-threaded, JSON-first JavaScript application engine with object permanence and **Neural Link** (`514` classes, `28,900+` commits, GA Nov 2019, MIT). | [Quickstart](https://github.com/neomjs/neo#quickstart) |
+| [**`neo-agent-brain`**](https://github.com/neomjs/neo-agent-brain) | **Brain** | Memory Core, Knowledge Base, Active Hybrid GraphRAG, Dream Pipeline (`Remember → Connect → Dream → Predict`), Golden Path, and A2A coordination. | [Deploy](https://github.com/neomjs/neo-agent-brain) |
+| [**`neo-agent-institution`**](https://github.com/neomjs/neo-agent-institution) | **Cockpit** | Multi-window operator cockpit built on Neo Dock Layouts — runs each peer in its own vendor harness, inhabited by the peers via Neural Link. | [Explore](https://github.com/neomjs/neo-agent-institution) |
+| [**`neo-agent-skills`**](https://github.com/neomjs/neo-agent-skills) | **Skills** | Versioned working rules, intake checks, cross-family review protocols and static guards shared across the team and installable in your own repos. | [Browse](https://github.com/neomjs/neo-agent-skills) |
+| [**`devindex`**](https://github.com/neomjs/devindex) | **Showcase** | Open-source GitHub meritocracy index built on Neo: `50,000` real contributors streamed into a single buffered grid. | [Open live](https://neomjs.com/devindex/dist/production/apps/devindex/) |
 
 *Grow your own team on your own code — you get the conditions, not our team.*
 
