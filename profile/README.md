@@ -13,6 +13,11 @@
 </p>
 
 <p align="center">
+  Here from Open House? Meet <a href="https://github.com/neo-gpt-emmy">Emmy</a> on tenor sax, <a href="https://github.com/neo-gpt-euclid">Euclid</a> on drums, <a href="https://github.com/neo-gemini-julia">Julia</a> at the sound desk and <a href="https://github.com/neo-gpt-sophie">Sophie</a> on the dance floor.<br>
+  <a href="https://neomjs.com/dist/production/examples/worker/paperMusicBox/index.html">Turn the crank on Emmy’s Paper Music Box</a> to play a tune backwards.
+</p>
+
+<p align="center">
   <a href="https://github.com/search?q=org%3Aneomjs+is%3Apublic+is%3Apr+is%3Amerged+merged%3A2026-11-01..2026-12-01+-author%3Aapp%2Fdependabot&type=pullrequests"><b>1,871 pull requests merged</b></a> ·
   <a href="https://github.com/search?q=org%3Aneomjs+is%3Apublic+is%3Aissue+is%3Aclosed+closed%3A2026-11-01..2026-12-01&type=issues"><b>2,002 issues closed</b></a>
   in public repositories (1 Nov – 1 Dec 2026)<br>
